@@ -1,0 +1,9 @@
+/* Feuille de style additionnelle : TP_CSS/style.css */
+/* Exemple :
+section {
+  border-radius: 12px;
+}
+*/
+ h1 { 
+  color: blue;    background-color: lightblue; 
+ }
