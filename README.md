@@ -1,2 +1,3 @@
-# travaux-pratiques-css
-Projet HTML/CSS — M104 · CMC Guelmim
+# TRAVAUX PRATIQUES : CSS
+
+Projet HTML/CSS synchronisé depuis **QuickLab2.0 (M104 · CMC Guelmim — OFPPT)**.
